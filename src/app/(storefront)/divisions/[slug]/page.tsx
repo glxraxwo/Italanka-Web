@@ -1,7 +1,9 @@
 import React from "react";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { readDbCached as readDb } from "@/lib/db";
 import { DivisionDetailClient } from "@/components/divisions/DivisionDetailClient";
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 
 // Cached and refreshed in the background (and right after any admin change), so pages open fast.
 export const revalidate = 60;
@@ -13,6 +15,39 @@ export async function generateStaticParams() {
     return db.categories.map((item) => ({ slug: item.slug }));
   } catch {
     return [];
+  }
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  try {
+    const db = await readDb();
+    const division = db.categories.find((c) => c.slug === slug || c.id === slug);
+    if (!division) return { title: "Division Not Found" };
+
+    const title = division.name.en;
+    const description = division.description.en || division.subtitle.en;
+    const url = `${SITE_URL}/divisions/${division.slug}`;
+    const images = division.imageUrl ? [{ url: division.imageUrl, alt: title }] : undefined;
+
+    return {
+      title,
+      description,
+      alternates: { canonical: url },
+      openGraph: {
+        type: "website",
+        url,
+        title: `${title} | ${SITE_NAME}`,
+        description,
+        images,
+      },
+    };
+  } catch {
+    return { title: "Product Division" };
   }
 }
 
