@@ -155,10 +155,18 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
   }, [cart, mounted]);
 
   const toggleTheme = () => {
-    const root = document.documentElement;
-    root.classList.add("theme-transition");
-    setTheme((prev) => (prev === "dark" ? "light" : "dark"));
-    window.setTimeout(() => root.classList.remove("theme-transition"), 450);
+    setTheme((prev) => {
+      const next = prev === "dark" ? "light" : "dark";
+      const root = document.documentElement;
+      root.classList.toggle("dark", next === "dark");
+      root.classList.toggle("light", next === "light");
+      try {
+        localStorage.setItem(STORAGE_THEME, next);
+      } catch {
+        // Ignore
+      }
+      return next;
+    });
   };
 
   const setLocale = (nextLocale: Locale) => {
