@@ -4,6 +4,9 @@
 
 /* ITALANKA — clean white industrial theme with a single crimson accent */
 :root {
+  --font-outfit: "Outfit", system-ui, sans-serif;
+  --font-inter: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
   --bg-canvas: #f4f4f6;
   --bg-elevated: #ffffff;
   --bg-card: #ffffff;
