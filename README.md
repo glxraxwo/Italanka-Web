@@ -1,4 +1,4 @@
-# ITALANKA ABRASIVES — B2B Industrial Storefront & Admin ERP
+# ITALANKA ABRASIVE — B2B Industrial Storefront & Admin ERP
 
 Complete multi-page Next.js App Router platform inspired by industrial-luxury Italian abrasive catalogs, enhanced with custom CAD/SVG studio renders, smooth Framer Motion interactions, Dark/Light themes, complete EN/IT bilingual support, and a real-time Admin ERP Dashboard.
 

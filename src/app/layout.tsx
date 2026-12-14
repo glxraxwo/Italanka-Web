@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   description: DEFAULT_DESCRIPTION,
   keywords: [
-    "Italanka Abrasives",
+    "Italanka Abrasive",
     "Italanka",
     "industrial abrasives Sri Lanka",
     "abrasives Italy",
@@ -67,7 +67,7 @@ const organizationJsonLd = {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
-      legalName: "ITALANKA ABRASIVES (PVT) LTD",
+      legalName: "ITALANKA ABRASIVE (PVT) LTD",
       url: SITE_URL,
       logo: `${SITE_URL}/icon.png`,
       email: "sales@italanka-abrasives.com",

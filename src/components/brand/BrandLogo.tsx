@@ -15,7 +15,7 @@ interface BrandLogoProps {
  * Explicit intrinsic dimensions prevent layout shift when opening drawers.
  */
 export function BrandLogo({
-  companyName = "ITALANKA ABRASIVES",
+  companyName = "ITALANKA ABRASIVE",
   compact = false,
   className,
   inverted = false,

@@ -323,7 +323,7 @@ export default function AdminInquiriesPage() {
                     <div className="flex flex-wrap gap-2">
                       {selected.email && (
                         <a
-                          href={`mailto:${selected.email}?subject=${encodeURIComponent(`Re: ${selected.subject}`)}&body=${encodeURIComponent(`Dear ${selected.name || "customer"},\n\nThank you for contacting Italanka Abrasives.\n\n`)}`}
+                          href={`mailto:${selected.email}?subject=${encodeURIComponent(`Re: ${selected.subject}`)}&body=${encodeURIComponent(`Dear ${selected.name || "customer"},\n\nThank you for contacting Italanka Abrasive.\n\n`)}`}
                           className="btn-shine inline-flex items-center gap-2 rounded-xl bg-red-600 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white shadow-glow transition hover:bg-red-700"
                         >
                           <Reply className="h-4 w-4" /> Reply by email

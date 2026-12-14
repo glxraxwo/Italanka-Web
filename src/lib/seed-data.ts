@@ -8,8 +8,8 @@ export const CONTACT_VERSION = 1;
 
 export const INITIAL_DB: DatabaseSchema = {
   settings: {
-    companyName: "ITALANKA ABRASIVES",
-    legalName: "ITALANKA ABRASIVES (PVT) LTD",
+    companyName: "ITALANKA ABRASIVE",
+    legalName: "ITALANKA ABRASIVE (PVT) LTD",
     tagline: {
       en: "Precision Industrial Abrasive Engineering & Surface Solutions",
       it: "Ingegneria Abrasiva Industriale di Precisione e Trattamento Superfici",

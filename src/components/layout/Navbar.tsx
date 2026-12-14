@@ -27,7 +27,7 @@ interface NavbarProps {
   categories?: Category[];
 }
 
-export function Navbar({ companyName = "ITALANKA ABRASIVES", categories = [] }: NavbarProps) {
+export function Navbar({ companyName = "ITALANKA ABRASIVE", categories = [] }: NavbarProps) {
   const pathname = usePathname();
   const router = useRouter();
   const { locale, setLocale, ui, cartTotalBoxes, setIsCartOpen, customer } = useApp();
